@@ -33,9 +33,9 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'LiveKit',
-  pageTitle: 'LiveKit Voice Agent',
-  pageDescription: 'A voice agent built with LiveKit',
+  companyName: 'Navisense',
+  pageTitle: 'Navisense Voice Agent',
+  pageDescription: 'A voice agent built for indoor navigation in complex environments like airports and shopping malls.',
 
   supportsChatInput: true,
   supportsVideoInput: true,
@@ -43,17 +43,17 @@ export const APP_CONFIG_DEFAULTS: AppConfig = {
   isPreConnectBufferEnabled: true,
 
   logo: '/lk-logo.svg',
-  accent: '#002cf2',
+  accent: '#ec4899',
   logoDark: '/lk-logo-dark.svg',
-  accentDark: '#1fd5f9',
-  startButtonText: 'Start call',
+  accentDark: '#ec4899',
+  startButtonText: 'Tap to Start',
 
   // optional: audio visualization configuration
-  // audioVisualizerType: 'bar',
-  // audioVisualizerColor: '#002cf2',
-  // audioVisualizerColorDark: '#1fd5f9',
-  // audioVisualizerColorShift: 0.3,
-  // audioVisualizerBarCount: 5,
+  audioVisualizerType: 'bar',
+  audioVisualizerColor: '#ec4899',
+  audioVisualizerColorDark: '#ec4899',
+  audioVisualizerColorShift: 0.3,
+  audioVisualizerBarCount: 5,
   // audioVisualizerType: 'radial',
   // audioVisualizerRadialBarCount: 24,
   // audioVisualizerRadialRadius: 100,
